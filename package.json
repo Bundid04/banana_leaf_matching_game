@@ -1,0 +1,13 @@
+{
+  "name": "banana-leaf-matching-game",
+  "version": "1.0.0",
+  "private": true,
+  "description": "เกมจับคู่ภาพ วัสดุอุปกรณ์ในงานใบตอง",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.21.2"
+  }
+}
