@@ -1,12 +1,14 @@
-# เกมจับคู่ภาพ วัสดุอุปกรณ์ในงานใบตอง
+# เกมจับคู่ภาพงานใบตอง
+
+เกม HTML Responsive 2 ด่าน
+- ด่าน 1: จับคู่วัสดุอุปกรณ์ในงานใบตอง
+- ด่าน 2: จับคู่ภาพผลงานใบตอง (ปลดล็อกเมื่อผ่านด่าน 1)
+- จับคู่ถูก +100 คะแนน / ผิด -10 คะแนน
+- รวมคะแนนอัตโนมัติเมื่อจบด่าน 2
+- รองรับมือถือ แท็บเล็ต และคอมพิวเตอร์
 
 ## Deploy บน Render
-1. อัปโหลดโฟลเดอร์นี้ขึ้น GitHub
-2. เข้า Render > New > Web Service
-3. เชื่อม GitHub repository
-4. Build Command: `npm install`
-5. Start Command: `npm start`
-6. Deploy
-
-หรือใช้ Blueprint จากไฟล์ `render.yaml`
-# banana_leaf_matching_game
+1. อัปโหลดไฟล์ทั้งหมดขึ้น GitHub
+2. Render > New > Blueprint
+3. เลือก repository ที่มี render.yaml
+4. Deploy ได้ทันที
